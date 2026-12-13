@@ -4,12 +4,12 @@ Pashto (Phonetic) is an XKB keyboard layout distributed as an APT-installable De
 
 ## Install and select the layout
 
-Ubuntu 26.04 GNOME was the original preview target. The v0.4.0 candidate adds automated package checks for Ubuntu 22.04 LTS (Jammy) and 24.04 LTS (Noble). GNOME and KDE Plasma desktop-session checks on those releases are pending.
+Ubuntu 26.04 GNOME was the original preview target. Version 0.4.0 adds automated package checks for Ubuntu 22.04 LTS (Jammy) and 24.04 LTS (Noble). GNOME and KDE Plasma desktop-session checks on those releases are pending.
 
 From the directory containing the downloaded package, run the following command. Use the filename of the package you downloaded.
 
 ```sh
-sudo apt install ./pashto-phonetic_0.4.0~rc1_all.deb
+sudo apt install ./pashto-phonetic_0.4.0_all.deb
 ```
 
 Sign out and back in so the desktop reloads its XKB layout list.
@@ -23,7 +23,7 @@ Sign out and back in so the desktop reloads its XKB layout list.
 
 The guide uses US QWERTY labels for physical keys. Shift+AltGr gives the same output as AltGr. See [mapping.tsv](mapping.tsv) for Unicode names and code points, including invisible formatting characters.
 
-The v0.4.0 candidate adds **AltGr+X** for ې, **AltGr+B** for گ, **AltGr+P** for ة, and **AltGr+.** for ◌ٌ. These characters were missing from the preview's coverage of the [Unicode CLDR Pashto and Pakistani Pashto main character sets](https://www.unicode.org/cldr/charts/49/summary/ps.html).
+Version 0.4.0 adds **AltGr+X** for ې, **AltGr+B** for گ, **AltGr+P** for ة, and **AltGr+.** for ◌ٌ. These characters were missing from the preview's coverage of the [Unicode CLDR Pashto and Pakistani Pashto main character sets](https://www.unicode.org/cldr/charts/49/summary/ps.html).
 
 ## Remove the package
 

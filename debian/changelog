@@ -1,4 +1,4 @@
-pashto-phonetic (0.4.0~rc1) UNRELEASED; urgency=medium
+pashto-phonetic (0.4.0) resolute; urgency=medium
 
   * Add package lifecycle checks for Ubuntu 22.04 and 24.04.
   * Verify compiled XKB outputs against the published keyboard mapping.
