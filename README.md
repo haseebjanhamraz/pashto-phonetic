@@ -6,7 +6,15 @@ Pashto (Phonetic) is an XKB keyboard layout distributed as an APT-installable De
 
 Ubuntu 26.04 GNOME was the original preview target. Version 0.4.0 adds automated package checks for Ubuntu 22.04 LTS (Jammy) and 24.04 LTS (Noble). GNOME and KDE Plasma desktop-session checks on those releases are pending.
 
-From the directory containing the downloaded package, run the following command. Use the filename of the package you downloaded.
+On Ubuntu 22.04 or 24.04, add the PPA once to receive this layout and future updates through APT.
+
+```sh
+sudo add-apt-repository ppa:kpcybers/pashto-phonetic
+sudo apt update
+sudo apt install pashto-phonetic
+```
+
+To install the standalone GitHub release, download the .deb and run this command from its directory.
 
 ```sh
 sudo apt install ./pashto-phonetic_0.4.0_all.deb
@@ -44,6 +52,6 @@ dpkg-buildpackage -A -us -uc
 
 The GNOME check needs Python GI and the GNOME desktop schemas. The keymap check needs `libxkbcommon0` and `xkb-data`. It compiles the layout and verifies all four modifier states against the published mapping, including the expected empty outputs. It also checks coverage of the CLDR Pashto main character sets. If you edit `mapping.tsv`, regenerate the guide with `python3 scripts/draw-layout.py`.
 
-GitHub Actions builds one architecture-independent package and tests its APT install, XKB data refresh, and purge on both Ubuntu releases. A pushed version tag matching the Debian package version, such as `v0.4.0`, creates a draft GitHub release after both package jobs pass. Review the desktop compatibility results before publishing. For a signed source upload to a PPA, prepare a release changelog for the target Ubuntu series and build with `dpkg-buildpackage -S -sa`.
+GitHub Actions builds one architecture-independent package and tests its APT install, XKB data refresh, and purge on Ubuntu 22.04, 24.04, and 26.04. A pushed version tag matching the Debian package version, such as `v0.4.0`, creates a draft GitHub release after the package tests pass. Review the desktop compatibility results before publishing. For a signed source upload to a PPA, prepare a release changelog for the target Ubuntu series and build with `dpkg-buildpackage -S -sa`.
 
 Licensed under the [MIT License](LICENSE).

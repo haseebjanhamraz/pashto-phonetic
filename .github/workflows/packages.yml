@@ -37,7 +37,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-22.04, ubuntu-24.04]
+        os: [ubuntu-22.04, ubuntu-24.04, ubuntu-26.04]
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v6
@@ -51,7 +51,7 @@ jobs:
         shell: bash
         run: |
           sudo apt-get update
-          sudo apt-get install -y xkb-data libxkbcommon0
+          sudo apt-get install -y xkb-data libxkbcommon0 dbus-daemon dconf-gsettings-backend
           registry=/usr/share/X11/xkb/rules/evdev.xml
           symbols=/usr/share/X11/xkb/symbols/pashto_phonetic
           original=$(mktemp)
@@ -68,6 +68,17 @@ jobs:
           test "$(grep -c '<name>pashto_phonetic</name>' "$registry")" -eq 1
           sudo apt-get purge -y pashto-phonetic
           test ! -e "$symbols"
+          cmp "$original" "$registry"
+
+          echo 'becbc698d2d29b8c26dfa37542cf9b254631d237c3151c66e36a684c78fd529c  tests/fixtures/pashto-phonetic_0.3.0~ppa1_all.deb' | sha256sum -c -
+          sudo apt-get install -y ./tests/fixtures/*.deb
+          test "$(dpkg-query -W -f='${Version}' pashto-phonetic)" = '0.3.0~ppa1'
+          export XDG_CONFIG_HOME="$(mktemp -d)"
+          export XDG_RUNTIME_DIR="$(mktemp -d)"
+          dbus-run-session -- bash tests/upgrade.sh
+          test "$(grep -c '<name>pashto_phonetic</name>' "$registry")" -eq 1
+          /usr/bin/python3 -B scripts/check-keymap.py --symbols "$symbols"
+          sudo apt-get purge -y pashto-phonetic
           cmp "$original" "$registry"
 
   draft-release:
