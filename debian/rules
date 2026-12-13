@@ -1,0 +1,26 @@
+#!/usr/bin/make -f
+p = debian/pashto-phonetic
+doc = $(p)/usr/share/doc/pashto-phonetic
+.PHONY: clean build build-arch build-indep binary binary-arch binary-indep
+clean:
+	rm -rf $(p) debian/files debian/tmp
+build: build-indep
+build-arch binary-arch build-indep:
+	@:
+binary: binary-indep
+binary-indep: build-indep
+	install -Dm644 pashto_phonetic $(p)/usr/share/X11/xkb/symbols/pashto_phonetic
+	install -Dm755 pashto-layout $(p)/usr/bin/pashto-layout
+	install -Dm755 debian/prerm $(p)/DEBIAN/prerm
+	install -Dm644 debian/triggers $(p)/DEBIAN/triggers
+	install -Dm755 registry.py $(p)/usr/lib/pashto-phonetic/registry.py
+	install -Dm755 debian/postinst $(p)/DEBIAN/postinst
+	install -Dm755 pashto-gnome $(p)/usr/bin/pashto-gnome
+	install -Dm644 pashto-phonetic.desktop $(p)/etc/xdg/autostart/pashto-phonetic.desktop
+	echo /etc/xdg/autostart/pashto-phonetic.desktop > $(p)/DEBIAN/conffiles
+	install -d $(doc)/docs
+	install -m644 debian/copyright LICENSE README.md mapping.tsv $(doc)/
+	install -m644 docs/keyboard-layout.svg $(doc)/docs/
+	gzip -9nc debian/changelog > $(doc)/changelog.gz
+	dpkg-gencontrol -P$(p)
+	dpkg-deb --root-owner-group --build $(p) ..

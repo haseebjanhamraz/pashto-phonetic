@@ -1,0 +1,5 @@
+#!/bin/sh
+set -e
+case "$1" in
+ configure|triggered) /usr/lib/pashto-phonetic/registry.py "$1" ;;
+esac

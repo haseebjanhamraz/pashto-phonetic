@@ -1,0 +1,396 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1010 512" role="img" aria-labelledby="title description">
+  <title id="title">Pashto (Phonetic) keyboard layout</title>
+  <desc id="description">Four keyboard rows. Each key shows its US QWERTY label above the normal, Shift, and AltGr outputs. The README links to a text reference.</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #152a33; }
+    .title { font-size: 24px; font-weight: 700; }
+    .legend { font-size: 14px; }
+    .label { font-size: 12px; font-weight: 700; }
+    .key { fill: #fff; stroke: #afc3c8; }
+    .glyph { font-family: "Noto Sans Arabic", "DejaVu Sans", sans-serif; font-size: 23px; }
+    .code, .empty { font-size: 10px; fill: #48626a; }
+    .normal { fill: #16343f; }
+    .shift { fill: #6e3257; }
+    .altgr { fill: #235747; }
+  </style>
+  <rect width="1010" height="512" rx="12" fill="#edf4f4"/>
+  <text x="18" y="33" class="title">Pashto (Phonetic) keyboard layout</text>
+  <text x="18" y="57" class="legend"><tspan class="normal">Top: Normal</tspan><tspan class="shift" dx="16">Middle: Shift</tspan><tspan class="altgr" dx="16">Bottom: AltGr</tspan><tspan dx="16">AltGr is Right Alt</tspan></text>
+  <g transform="translate(18 71)">
+    <title>` (TLDE) — Normal: U064B ARABIC FATHATAN, Shift: U064D ARABIC KASRATAN, AltGr: U0652 ARABIC SUKUN</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">`</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">◌ً</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">◌ٍ</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">◌ْ</text>
+  </g>
+  <g transform="translate(90 71)">
+    <title>1 (AE01) — Normal: U06F1 EXTENDED ARABIC-INDIC DIGIT ONE, Shift: U0021 EXCLAMATION MARK, AltGr: U0640 ARABIC TATWEEL</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">1</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">۱</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">!</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">ـ</text>
+  </g>
+  <g transform="translate(162 71)">
+    <title>2 (AE02) — Normal: U06F2 EXTENDED ARABIC-INDIC DIGIT TWO, Shift: U002C COMMA, AltGr: U005F LOW LINE</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">2</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">۲</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">,</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">_</text>
+  </g>
+  <g transform="translate(234 71)">
+    <title>3 (AE03) — Normal: U06F3 EXTENDED ARABIC-INDIC DIGIT THREE, Shift: U002F SOLIDUS, AltGr: VoidSymbol</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">3</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">۳</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">/</text>
+    <text class="empty " x="40" y="82" text-anchor="middle">—</text>
+  </g>
+  <g transform="translate(306 71)">
+    <title>4 (AE04) — Normal: U06F4 EXTENDED ARABIC-INDIC DIGIT FOUR, Shift: U0626 ARABIC LETTER YEH WITH HAMZA ABOVE, AltGr: VoidSymbol</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">4</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">۴</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">ئ</text>
+    <text class="empty " x="40" y="82" text-anchor="middle">—</text>
+  </g>
+  <g transform="translate(378 71)">
+    <title>5 (AE05) — Normal: U06F5 EXTENDED ARABIC-INDIC DIGIT FIVE, Shift: VoidSymbol, AltGr: U066A ARABIC PERCENT SIGN</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">5</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">۵</text>
+    <text class="empty " x="40" y="55" text-anchor="middle">—</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">٪</text>
+  </g>
+  <g transform="translate(450 71)">
+    <title>6 (AE06) — Normal: U06F6 EXTENDED ARABIC-INDIC DIGIT SIX, Shift: U0621 ARABIC LETTER HAMZA, AltGr: VoidSymbol</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">6</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">۶</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">ء</text>
+    <text class="empty " x="40" y="82" text-anchor="middle">—</text>
+  </g>
+  <g transform="translate(522 71)">
+    <title>7 (AE07) — Normal: U06F7 EXTENDED ARABIC-INDIC DIGIT SEVEN, Shift: U0654 ARABIC HAMZA ABOVE, AltGr: U0654 ARABIC HAMZA ABOVE</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">7</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">۷</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">◌ٔ</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">◌ٔ</text>
+  </g>
+  <g transform="translate(594 71)">
+    <title>8 (AE08) — Normal: U06F8 EXTENDED ARABIC-INDIC DIGIT EIGHT, Shift: U0652 ARABIC SUKUN, AltGr: U066D ARABIC FIVE POINTED STAR</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">8</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">۸</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">◌ْ</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">٭</text>
+  </g>
+  <g transform="translate(666 71)">
+    <title>9 (AE09) — Normal: U06F9 EXTENDED ARABIC-INDIC DIGIT NINE, Shift: U0029 RIGHT PARENTHESIS, AltGr: U06DE ARABIC START OF RUB EL HIZB</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">9</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">۹</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">)</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">۞</text>
+  </g>
+  <g transform="translate(738 71)">
+    <title>0 (AE10) — Normal: U06F0 EXTENDED ARABIC-INDIC DIGIT ZERO, Shift: U0028 LEFT PARENTHESIS, AltGr: U002E FULL STOP</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">0</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">۰</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">(</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">.</text>
+  </g>
+  <g transform="translate(810 71)">
+    <title>- (AE11) — Normal: U0623 ARABIC LETTER ALEF WITH HAMZA ABOVE, Shift: U0651 ARABIC SHADDA, AltGr: U002D HYPHEN-MINUS</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">-</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">أ</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">◌ّ</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">-</text>
+  </g>
+  <g transform="translate(882 71)">
+    <title>= (AE12) — Normal: U0625 ARABIC LETTER ALEF WITH HAMZA BELOW, Shift: U0653 ARABIC MADDAH ABOVE, AltGr: U066D ARABIC FIVE POINTED STAR</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">=</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">إ</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">◌ٓ</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">٭</text>
+  </g>
+  <g transform="translate(49 172)">
+    <title>q (AD01) — Normal: U0642 ARABIC LETTER QAF, Shift: U069A ARABIC LETTER SEEN WITH DOT BELOW AND DOT ABOVE, AltGr: U200D ZERO WIDTH JOINER</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">q</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">ق</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">ښ</text>
+    <text class="code " x="40" y="82" text-anchor="middle">U+200D</text>
+  </g>
+  <g transform="translate(121 172)">
+    <title>w (AD02) — Normal: U0648 ARABIC LETTER WAW, Shift: U0624 ARABIC LETTER WAW WITH HAMZA ABOVE, AltGr: U200C ZERO WIDTH NON-JOINER</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">w</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">و</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">ؤ</text>
+    <text class="code " x="40" y="82" text-anchor="middle">U+200C</text>
+  </g>
+  <g transform="translate(193 172)">
+    <title>e (AD03) — Normal: U0639 ARABIC LETTER AIN, Shift: U0696 ARABIC LETTER REH WITH DOT BELOW AND DOT ABOVE, AltGr: U0655 ARABIC HAMZA BELOW</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">e</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">ع</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">ږ</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">◌ٕ</text>
+  </g>
+  <g transform="translate(265 172)">
+    <title>r (AD04) — Normal: U0631 ARABIC LETTER REH, Shift: U0693 ARABIC LETTER REH WITH RING, AltGr: U202C POP DIRECTIONAL FORMATTING</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">r</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">ر</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">ړ</text>
+    <text class="code " x="40" y="82" text-anchor="middle">U+202C</text>
+  </g>
+  <g transform="translate(337 172)">
+    <title>t (AD05) — Normal: U062A ARABIC LETTER TEH, Shift: U067C ARABIC LETTER TEH WITH RING, AltGr: U0656 ARABIC SUBSCRIPT ALEF</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">t</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">ت</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">ټ</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">◌ٖ</text>
+  </g>
+  <g transform="translate(409 172)">
+    <title>y (AD06) — Normal: U06D2 ARABIC LETTER YEH BARREE, Shift: U06D3 ARABIC LETTER YEH BARREE WITH HAMZA ABOVE, AltGr: U0670 ARABIC LETTER SUPERSCRIPT ALEF</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">y</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">ے</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">ۓ</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">◌ٰ</text>
+  </g>
+  <g transform="translate(481 172)">
+    <title>u (AD07) — Normal: U0626 ARABIC LETTER YEH WITH HAMZA ABOVE, Shift: U06CC ARABIC LETTER FARSI YEH, AltGr: U0621 ARABIC LETTER HAMZA</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">u</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">ئ</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">ی</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">ء</text>
+  </g>
+  <g transform="translate(553 172)">
+    <title>i (AD08) — Normal: U064A ARABIC LETTER YEH, Shift: U06CD ARABIC LETTER YEH WITH TAIL, AltGr: U0649 ARABIC LETTER ALEF MAKSURA</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">i</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">ي</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">ۍ</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">ى</text>
+  </g>
+  <g transform="translate(625 172)">
+    <title>o (AD09) — Normal: U0647 ARABIC LETTER HEH, Shift: U06C0 ARABIC LETTER HEH WITH YEH ABOVE, AltGr: U06C0 ARABIC LETTER HEH WITH YEH ABOVE</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">o</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">ه</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">ۀ</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">ۀ</text>
+  </g>
+  <g transform="translate(697 172)">
+    <title>p (AD10) — Normal: U067E ARABIC LETTER PEH, Shift: U064F ARABIC DAMMA, AltGr: U0629 ARABIC LETTER TEH MARBUTA</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">p</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">پ</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">◌ُ</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">ة</text>
+  </g>
+  <g transform="translate(769 172)">
+    <title>[ (AD11) — Normal: U0685 ARABIC LETTER HAH WITH THREE DOTS ABOVE, Shift: U201C LEFT DOUBLE QUOTATION MARK, AltGr: U2018 LEFT SINGLE QUOTATION MARK</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">[</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">څ</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">“</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">‘</text>
+  </g>
+  <g transform="translate(841 172)">
+    <title>] (AD12) — Normal: U0681 ARABIC LETTER HAH WITH HAMZA ABOVE, Shift: U201D RIGHT DOUBLE QUOTATION MARK, AltGr: U2019 RIGHT SINGLE QUOTATION MARK</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">]</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">ځ</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">”</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">’</text>
+  </g>
+  <g transform="translate(913 172)">
+    <title>\ (BKSL) — Normal: U06BE ARABIC LETTER HEH DOACHASHMEE, Shift: U0640 ARABIC TATWEEL, AltGr: U005F LOW LINE</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">\</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">ھ</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">ـ</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">_</text>
+  </g>
+  <g transform="translate(68 273)">
+    <title>a (AC01) — Normal: U0627 ARABIC LETTER ALEF, Shift: U0622 ARABIC LETTER ALEF WITH MADDA ABOVE, AltGr: U0653 ARABIC MADDAH ABOVE</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">a</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">ا</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">آ</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">◌ٓ</text>
+  </g>
+  <g transform="translate(140 273)">
+    <title>s (AC02) — Normal: U0633 ARABIC LETTER SEEN, Shift: U0635 ARABIC LETTER SAD, AltGr: U064F ARABIC DAMMA</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">s</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">س</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">ص</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">◌ُ</text>
+  </g>
+  <g transform="translate(212 273)">
+    <title>d (AC03) — Normal: U062F ARABIC LETTER DAL, Shift: U0689 ARABIC LETTER DAL WITH RING, AltGr: U200E LEFT-TO-RIGHT MARK</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">d</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">د</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">ډ</text>
+    <text class="code " x="40" y="82" text-anchor="middle">U+200E</text>
+  </g>
+  <g transform="translate(284 273)">
+    <title>f (AC04) — Normal: U0641 ARABIC LETTER FEH, Shift: U0656 ARABIC SUBSCRIPT ALEF, AltGr: U202A LEFT-TO-RIGHT EMBEDDING</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">f</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">ف</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">◌ٖ</text>
+    <text class="code " x="40" y="82" text-anchor="middle">U+202A</text>
+  </g>
+  <g transform="translate(356 273)">
+    <title>g (AC05) — Normal: U06AB ARABIC LETTER KAF WITH RING, Shift: U063A ARABIC LETTER GHAIN, AltGr: U202D LEFT-TO-RIGHT OVERRIDE</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">g</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">ګ</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">غ</text>
+    <text class="code " x="40" y="82" text-anchor="middle">U+202D</text>
+  </g>
+  <g transform="translate(428 273)">
+    <title>h (AC06) — Normal: U062E ARABIC LETTER KHAH, Shift: U062D ARABIC LETTER HAH, AltGr: U0647 ARABIC LETTER HEH</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">h</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">خ</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">ح</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">ه</text>
+  </g>
+  <g transform="translate(500 273)">
+    <title>j (AC07) — Normal: U062C ARABIC LETTER JEEM, Shift: U0636 ARABIC LETTER DAD, AltGr: U0659 ARABIC ZWARAKAY</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">j</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">ج</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">ض</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">◌ٙ</text>
+  </g>
+  <g transform="translate(572 273)">
+    <title>k (AC08) — Normal: U06A9 ARABIC LETTER KEHEH, Shift: U062E ARABIC LETTER KHAH, AltGr: U065A ARABIC VOWEL SIGN SMALL V ABOVE</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">k</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">ک</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">خ</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">◌ٚ</text>
+  </g>
+  <g transform="translate(644 273)">
+    <title>l (AC09) — Normal: U0644 ARABIC LETTER LAM, Shift: U0652 ARABIC SUKUN, AltGr: U0657 ARABIC INVERTED DAMMA</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">l</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">ل</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">◌ْ</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">◌ٗ</text>
+  </g>
+  <g transform="translate(716 273)">
+    <title>; (AC10) — Normal: U061B ARABIC SEMICOLON, Shift: U003A COLON, AltGr: U002F SOLIDUS</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">;</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">؛</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">:</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">/</text>
+  </g>
+  <g transform="translate(788 273)">
+    <title>&#x27; (AC11) — Normal: U2018 LEFT SINGLE QUOTATION MARK, Shift: U0022 QUOTATION MARK, AltGr: VoidSymbol</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">&#x27;</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">‘</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">&quot;</text>
+    <text class="empty " x="40" y="82" text-anchor="middle">—</text>
+  </g>
+  <g transform="translate(93 374)">
+    <title>z (AB01) — Normal: U0632 ARABIC LETTER ZAIN, Shift: U0630 ARABIC LETTER THAL, AltGr: VoidSymbol</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">z</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">ز</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">ذ</text>
+    <text class="empty " x="40" y="82" text-anchor="middle">—</text>
+  </g>
+  <g transform="translate(165 374)">
+    <title>x (AB02) — Normal: U0634 ARABIC LETTER SHEEN, Shift: U0698 ARABIC LETTER JEH, AltGr: U06D0 ARABIC LETTER E</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">x</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">ش</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">ژ</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">ې</text>
+  </g>
+  <g transform="translate(237 374)">
+    <title>c (AB03) — Normal: U0686 ARABIC LETTER TCHEH, Shift: U062B ARABIC LETTER THEH, AltGr: VoidSymbol</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">c</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">چ</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">ث</text>
+    <text class="empty " x="40" y="82" text-anchor="middle">—</text>
+  </g>
+  <g transform="translate(309 374)">
+    <title>v (AB04) — Normal: U0637 ARABIC LETTER TAH, Shift: U0638 ARABIC LETTER ZAH, AltGr: VoidSymbol</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">v</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">ط</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">ظ</text>
+    <text class="empty " x="40" y="82" text-anchor="middle">—</text>
+  </g>
+  <g transform="translate(381 374)">
+    <title>b (AB05) — Normal: U0628 ARABIC LETTER BEH, Shift: U064B ARABIC FATHATAN, AltGr: U06AF ARABIC LETTER GAF</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">b</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">ب</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">◌ً</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">گ</text>
+  </g>
+  <g transform="translate(453 374)">
+    <title>n (AB06) — Normal: U0646 ARABIC LETTER NOON, Shift: U06BC ARABIC LETTER NOON WITH RING, AltGr: U06BA ARABIC LETTER NOON GHUNNA</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">n</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">ن</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">ڼ</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">ں</text>
+  </g>
+  <g transform="translate(525 374)">
+    <title>m (AB07) — Normal: U0645 ARABIC LETTER MEEM, Shift: VoidSymbol, AltGr: VoidSymbol</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">m</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">م</text>
+    <text class="empty " x="40" y="55" text-anchor="middle">—</text>
+    <text class="empty " x="40" y="82" text-anchor="middle">—</text>
+  </g>
+  <g transform="translate(597 374)">
+    <title>, (AB08) — Normal: U060C ARABIC COMMA, Shift: U0650 ARABIC KASRA, AltGr: VoidSymbol</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">,</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">،</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">◌ِ</text>
+    <text class="empty " x="40" y="82" text-anchor="middle">—</text>
+  </g>
+  <g transform="translate(669 374)">
+    <title>. (AB09) — Normal: U06D4 ARABIC FULL STOP, Shift: U064E ARABIC FATHA, AltGr: U064C ARABIC DAMMATAN</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">.</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">۔</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">◌َ</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">◌ٌ</text>
+  </g>
+  <g transform="translate(741 374)">
+    <title>/ (AB10) — Normal: U0685 ARABIC LETTER HAH WITH THREE DOTS ABOVE, Shift: U061F ARABIC QUESTION MARK, AltGr: U002F SOLIDUS</title>
+    <rect class="key" width="68" height="95" rx="6"/>
+    <text class="label" x="7" y="15">/</text>
+    <text class="glyph normal" x="40" y="28" text-anchor="middle">څ</text>
+    <text class="glyph shift" x="40" y="55" text-anchor="middle">؟</text>
+    <text class="glyph altgr" x="40" y="82" text-anchor="middle">/</text>
+  </g>
+  <text x="18" y="495" class="legend">— means no character. Invisible characters use Unicode codes. Shift+AltGr matches AltGr.</text>
+</svg>

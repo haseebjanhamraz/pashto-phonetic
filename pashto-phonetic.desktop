@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Pashto Phonetic Keyboard Setup
+Exec=/usr/bin/pashto-gnome auto
+TryExec=/usr/bin/pashto-gnome
+OnlyShowIn=GNOME;
+NoDisplay=true
+Terminal=false

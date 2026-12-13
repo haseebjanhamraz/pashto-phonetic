@@ -1,0 +1,4 @@
+interest-noawait /usr/share/X11/xkb/rules/evdev.xml
+interest-noawait /usr/share/xkeyboard-config-2/rules/evdev.xml
+interest-noawait /usr/share/X11/xkb/rules/base.xml
+interest-noawait /usr/share/xkeyboard-config-2/rules/base.xml

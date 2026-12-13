@@ -1,0 +1,38 @@
+#!/usr/bin/python3
+import os, sys
+from pathlib import Path
+from gi.repository import Gio, GLib
+
+NEW=('xkb','pashto_phonetic')
+OLD=('xkb','custom')
+def configure(settings, directory, action, migrate):
+    done=directory/'independent-v1'
+    if action=='auto' and done.exists(): return
+    sources=settings.get_value('sources').unpack()
+    if not sources: sys.exit('Initialize your first GNOME keyboard and retry pashto-gnome enable.')
+    updated=[]
+    for item in sources:
+        if migrate and item==OLD: item=NEW
+        if item==NEW and (action=='disable' or NEW in updated): continue
+        updated.append(item)
+    opted_out=(directory/'configured').exists() and not (migrate and OLD in sources)
+    if NEW not in updated and (action=='enable' or (action=='auto' and not opted_out)):
+        updated.append(NEW)
+    if not updated: sys.exit('Add another keyboard before disabling Pashto.')
+    directory.mkdir(mode=0o700,parents=True,exist_ok=True)
+    if updated!=sources:
+        if not settings.is_writable('sources') or not settings.set_value('sources',GLib.Variant('a(ss)',updated)):
+            sys.exit('GNOME input sources are locked.')
+        Gio.Settings.sync()
+        if settings.get_value('sources').unpack()!=updated: sys.exit('Could not confirm settings.')
+    done.touch(mode=0o600)
+    if action!='auto': print('GNOME input sources:',updated)
+
+if __name__=='__main__':
+    if os.geteuid()==0: sys.exit('Run as your GNOME user without sudo.')
+    if len(sys.argv)!=2 or sys.argv[1] not in ('auto','enable','disable'): sys.exit('Usage: pashto-gnome enable|disable')
+    directory=Path(GLib.get_user_config_dir())/'pashto-phonetic'
+    migrate=(Path('/var/lib/pashto-phonetic/migrate-custom').exists()
+             and not (directory/'independent-v1').exists()
+             and not os.path.lexists('/usr/share/X11/xkb/symbols/custom'))
+    configure(Gio.Settings.new('org.gnome.desktop.input-sources'),directory,sys.argv[1],migrate)

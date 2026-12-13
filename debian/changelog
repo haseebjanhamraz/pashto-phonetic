@@ -1,0 +1,29 @@
+pashto-phonetic (0.4.0~rc1) UNRELEASED; urgency=medium
+
+  * Add package lifecycle checks for Ubuntu 22.04 and 24.04.
+  * Verify compiled XKB outputs against the published keyboard mapping.
+  * Add four missing Pashto exemplar characters to unused AltGr positions.
+  * Ship the visual keyboard reference and document KDE Plasma setup.
+
+ -- Haseeb Jan Hamraz <thekpcybers@gmail.com>  Sun, 13 Dec 2026 20:30:00 +0500
+
+pashto-phonetic (0.3.0~ppa1) resolute; urgency=medium
+
+  * Register an independent Pashto (Phonetic) XKB layout.
+  * Migrate the previous Pashto custom slot once per GNOME user.
+
+ -- Haseeb Jan Hamraz <thekpcybers@gmail.com>  Sun, 13 Dec 2026 20:15:00 +0500
+
+pashto-phonetic (0.2.0~ppa1) resolute; urgency=medium
+
+  * Enable the available XKB custom slot on installation.
+  * Append Pashto once per GNOME account at login, preserving other sources.
+
+ -- Haseeb Jan Hamraz <thekpcybers@gmail.com>  Sun, 13 Dec 2026 20:00:00 +0500
+
+pashto-phonetic (0.1.1~ppa1) resolute; urgency=medium
+
+  * Package the 0.1.0 preview layout for the first Ubuntu PPA build.
+  * Retain optional custom slot activation and existing mappings.
+
+ -- Haseeb Jan Hamraz <thekpcybers@gmail.com>  Sun, 13 Dec 2026 19:15:00 +0500

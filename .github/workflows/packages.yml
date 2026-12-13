@@ -1,0 +1,90 @@
+name: Debian package
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Build package
+        shell: bash
+        run: |
+          dpkg-buildpackage -A -us -uc
+          version=$(dpkg-parsechangelog -S Version)
+          if [[ "$GITHUB_REF_TYPE" == tag && "$GITHUB_REF_NAME" == v* ]]; then
+            test "$GITHUB_REF_NAME" = "v$version"
+          fi
+          mkdir -p dist
+          cp "../pashto-phonetic_${version}_all.deb" dist/
+          cd dist
+          sha256sum -- *.deb > SHA256SUMS
+      - uses: actions/upload-artifact@v7
+        with:
+          name: pashto-phonetic-deb
+          path: dist/
+          if-no-files-found: error
+
+  test:
+    needs: build
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-22.04, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v8
+        with:
+          name: pashto-phonetic-deb
+          path: dist/
+      - name: Verify package lifecycle and keyboard mapping
+        shell: bash
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y xkb-data libxkbcommon0
+          registry=/usr/share/X11/xkb/rules/evdev.xml
+          symbols=/usr/share/X11/xkb/symbols/pashto_phonetic
+          original=$(mktemp)
+          cp "$registry" "$original"
+
+          (cd dist && sha256sum -c SHA256SUMS)
+          sudo apt-get install -y ./dist/*.deb
+          test "$(grep -c '<name>pashto_phonetic</name>' "$registry")" -eq 1
+          /usr/bin/python3 -B test-gnome.py
+          /usr/bin/python3 -B scripts/check-keymap.py --symbols "$symbols"
+          /usr/bin/python3 -B scripts/draw-layout.py --check
+
+          sudo apt-get install -y --reinstall xkb-data
+          test "$(grep -c '<name>pashto_phonetic</name>' "$registry")" -eq 1
+          sudo apt-get purge -y pashto-phonetic
+          test ! -e "$symbols"
+          cmp "$original" "$registry"
+
+  draft-release:
+    if: github.ref_type == 'tag' && startsWith(github.ref_name, 'v')
+    needs: test
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: pashto-phonetic-deb
+          path: dist/
+      - name: Draft GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          (cd dist && sha256sum -c SHA256SUMS)
+          gh release create "$GITHUB_REF_NAME" dist/*.deb dist/SHA256SUMS \
+            --repo "$GITHUB_REPOSITORY" --verify-tag --draft --generate-notes

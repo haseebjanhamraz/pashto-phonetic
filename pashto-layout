@@ -1,0 +1,6 @@
+#!/bin/sh
+if [ "$(id -u)" = 0 ]; then
+ echo "Registration is automatic. Run pashto-gnome enable or disable as your desktop user." >&2
+ exit 0
+fi
+exec /usr/bin/pashto-gnome "$@"
