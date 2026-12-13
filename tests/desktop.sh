@@ -28,9 +28,13 @@ gdbus wait --session --timeout 90 "$ready"
 # A newly mapped window can precede the shell's initial overview.
 sleep 4
 xdotool key Escape
-xterm -u8 -T PashtoTypingCheck -e bash -c 'cat > "$XDG_RUNTIME_DIR/typed"' &
-window=$(timeout 30 xdotool search --sync --onlyvisible --name '^PashtoTypingCheck$' | head -1)
-xdotool windowactivate --sync "$window"
+GDK_BACKEND=x11 /usr/bin/python3 tests/typing-window.py &
+for attempt in {1..100}; do
+    [[ -s "$XDG_RUNTIME_DIR/typing-xid" ]] && break
+    sleep 0.1
+done
+window=$(cat "$XDG_RUNTIME_DIR/typing-xid")
+xdotool windowraise "$window" mousemove --window "$window" 90 40 click 1
 xdotool windowfocus --sync "$window"
 echo 'Testing initial US layout'
 /usr/bin/python3 tests/type-keys.py us

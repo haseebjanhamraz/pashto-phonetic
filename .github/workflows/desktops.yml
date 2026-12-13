@@ -29,7 +29,7 @@ jobs:
             packages=(plasma-workspace kded5 kwin-x11 plasma-desktop systemsettings)
           fi
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends "${packages[@]}" build-essential xvfb xauth python3-xlib x11-xkb-utils xfonts-base xdotool xterm dbus-x11 libgl1-mesa-dri
+          sudo apt-get install -y --no-install-recommends "${packages[@]}" build-essential xvfb xauth python3-xlib x11-xkb-utils gir1.2-gtk-3.0 xdotool dbus-x11 libgl1-mesa-dri
           dpkg-buildpackage -A -us -uc
           sudo apt-get install -y ../pashto-phonetic_*_all.deb
       - name: Switch layout and type in a desktop application
