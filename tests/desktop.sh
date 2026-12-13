@@ -25,11 +25,11 @@ CONFIG
     ready=org.kde.plasmashell
 fi
 gdbus wait --session --timeout 90 "$ready"
-xterm -u8 -T PashtoTypingCheck -e bash -c 'cat > "$XDG_RUNTIME_DIR/typed"' &
-window=$(timeout 30 xdotool search --sync --onlyvisible --name '^PashtoTypingCheck$' | head -1)
 # A newly mapped window can precede the shell's initial overview.
 sleep 4
 xdotool key Escape
+xterm -u8 -T PashtoTypingCheck -e bash -c 'cat > "$XDG_RUNTIME_DIR/typed"' &
+window=$(timeout 30 xdotool search --sync --onlyvisible --name '^PashtoTypingCheck$' | head -1)
 xdotool windowactivate --sync "$window"
 xdotool windowfocus --sync "$window"
 echo 'Testing initial US layout'
