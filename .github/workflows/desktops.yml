@@ -1,0 +1,41 @@
+name: Desktop typing
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  typing:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-22.04, ubuntu-24.04]
+        desktop: [GNOME, KDE]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    env:
+      DESKTOP: ${{ matrix.desktop }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Install desktop and keyboard
+        shell: bash
+        run: |
+          if [[ "$DESKTOP" == GNOME ]]; then
+            packages=(gnome-shell gnome-control-center gir1.2-gnomedesktop-3.0)
+          else
+            packages=(plasma-workspace kwin-x11 plasma-desktop systemsettings)
+          fi
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends "${packages[@]}" xvfb xauth xdotool xterm dbus-x11 libgl1-mesa-dri
+          dpkg-buildpackage -A -us -uc
+          sudo apt-get install -y ../pashto-phonetic_*_all.deb
+      - name: Switch layout and type in a desktop application
+        shell: bash
+        run: |
+          export XDG_CONFIG_HOME="$(mktemp -d)" XDG_RUNTIME_DIR="$(mktemp -d)"
+          export LANG=C.UTF-8 XDG_SESSION_TYPE=x11 XDG_CURRENT_DESKTOP="$DESKTOP"
+          export LIBGL_ALWAYS_SOFTWARE=1
+          timeout 180 xvfb-run -a -s '-screen 0 1280x800x24' dbus-run-session -- bash tests/desktop.sh
